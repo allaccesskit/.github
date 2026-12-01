@@ -29,7 +29,7 @@ The portal, API and one repository per product follow.
 
 In active development. The repositories are private for now.
 
-Built by [Design of a Decade Inc.](https://designofadecade.com) in Burlington, Ontario. Questions or a walkthrough: [info@allaccesskit.com](mailto:info@allaccesskit.com)
+Built in Burlington, Ontario. Questions or a walkthrough: [info@allaccesskit.com](mailto:info@allaccesskit.com)
 
 → [allaccesskit.com](https://allaccesskit.com) · [LinkedIn](https://www.linkedin.com/company/allaccesskit) · [Instagram](https://www.instagram.com/allaccesskit/)
 
