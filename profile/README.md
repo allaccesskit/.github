@@ -31,6 +31,6 @@ In active development. The repositories are private for now.
 
 Built by [Design of a Decade Inc.](https://designofadecade.com) in Burlington, Ontario. Questions or a walkthrough: [info@allaccesskit.com](mailto:info@allaccesskit.com)
 
-→ [allaccesskit.com](https://allaccesskit.com)
+→ [allaccesskit.com](https://allaccesskit.com) · [LinkedIn](https://www.linkedin.com/company/allaccesskit) · [Instagram](https://www.instagram.com/allaccesskit/)
 
 <sub>Tessitura and TNEW are trademarks of their respective owners. AllAccess Kit is an independent product.</sub>
