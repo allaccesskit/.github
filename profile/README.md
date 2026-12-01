@@ -3,7 +3,7 @@
   <img alt="AllAccess Kit" src="https://allaccesskit.com/brand/logos/allaccess-kit-primary.svg" width="280">
 </picture>
 
-**Front-of-house tools for venues, theatres and events.**
+**Front-of-house tools for venues, theatres, museums, attractions and events.**
 
 AllAccess Kit is a subscription platform for box offices and front-of-house teams. It starts with custom seat maps for venues that sell on Tessitura TNEW, then adds wallet passes and ticket scanning. Three tools, one account.
 
